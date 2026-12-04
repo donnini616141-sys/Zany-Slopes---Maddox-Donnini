@@ -970,7 +970,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::YetiCollider
   animator: {fileID: 446228350}
-  speed: 7
+  speed: 9.5
   stopPosition: -225
   skier: {fileID: 234080424}
   skierCamera: {fileID: 519420032}
